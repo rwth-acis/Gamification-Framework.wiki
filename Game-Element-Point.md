@@ -1,0 +1,10 @@
+- Type : Implicit
+- Dependencies : -
+- Depender : 
+	- Action : Player get point(s) when do an action 
+	- Level : Total collected point by player determine player level
+	- Leaderboard : Total collected point by player determin player position in leaderboard
+	- Achievement : Player who gains achievement can be rewarded with some points
+- Implementation : Define point unit name
+- Example :
+	-  	Point unit name : dollar, euro, pts
