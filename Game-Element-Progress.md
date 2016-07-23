@@ -1,5 +1,7 @@
 - Type : Implicit
-- Dependencies : action, point
+- Dependencies : 
+        - Action
+        - Point
 - Depender : 
 	- Level
 	- Quest
