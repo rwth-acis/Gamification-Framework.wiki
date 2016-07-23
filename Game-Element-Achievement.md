@@ -1,1 +1,8 @@
-Game Element Achievement
+- Type : Explicit
+- Dependencies : 
+	- Badge
+	- Point
+- Depender :
+	- Quest
+- Implementation : 
+- Example :
