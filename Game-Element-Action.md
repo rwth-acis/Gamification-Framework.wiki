@@ -1,0 +1,7 @@
+- Type : Explicit
+- Dependencies : 
+	- Point
+- Depender : 
+	- Quest
+- Implementation : 
+- Example :
