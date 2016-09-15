@@ -1,9 +1,0 @@
-- Type : Implicit
-- Dependencies : 
-        - Action
-        - Point
-- Depender : 
-	- Level
-	- Quest
-- Implementation : 
-- Example :
