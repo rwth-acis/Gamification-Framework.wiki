@@ -1,7 +1,14 @@
 - Type : Explicit
 - Dependencies : 
-	- Point
+	- Point : Action can have a point value that is given to the player when the player has performed the action
 - Depender : 
-	- Quest
-- Implementation : 
+	- Quest : To completed quest, an action or some actions need to be performed
+- Implementation : Define action id, name, description, and point value
 - Example :
+	-  Action ID : upload
+	-  Action name : Upload File
+	-  Action description : Upload file action
+	-  Point value : 1
+	-  Use notification : Yes
+	-  Notification message : Congratulations! You are now a master!
+
