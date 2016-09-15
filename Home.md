@@ -9,12 +9,11 @@ Here are the game elements that are used in Gamification-Framework. From the imp
 * Badge
 * Achievement
 * Level 
+* Point
 * Leaderboard
 
 ### Implicit
 * Notification 
-* Point
 * Progress
-* Social Media Sharing
 
 
