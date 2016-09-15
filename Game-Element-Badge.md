@@ -1,6 +1,12 @@
 - Type : Explicit
-- Dependencies : 
+- Dependencies : -
 - Depender : 
-	- Achievement
-- Implementation : 
+	- Achievement : Achievement can use badge element as the reward to be given to the player
+- Implementation : Define badge id, name, description, and badge image
 - Example :
+	-  Badge ID : master_badge
+	-  Badge name : The Master
+	-  Badge description : The master badge
+	-  Badge image : image
+	-  Use notification : Yes
+	-  Notification message : You gain a master badge!
