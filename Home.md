@@ -28,6 +28,8 @@ The three files are :
 	- gamifier.js - A generated source that contains the implementation of AOP
 
 * Gamification Visualization - A *gamification visualization* widget that should be placed in the same space as gamified application.
+
+
 ## Game Elements Specification
 Here are the game elements that are used in Gamification-Framework. From the implementation point of view, they are divided into two categories, implicit implementation and explicit implementation. 
 ### Explicit
