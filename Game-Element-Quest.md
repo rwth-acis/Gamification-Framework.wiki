@@ -2,7 +2,21 @@
 - Dependencies :
 	- Action
 	- Achievement
-	- Progress
-- Depender : 
-- Implementation : 
+- Implementation : Define quest id, name, description, quest status, constraint to reveal the quest, action(s) that need to be executed, use notification, and notification message.
+	- Quest constraint : 
+		- Quest : Quest can be revealed if another quest has been completed. A quest id that need to be completed should be specified
+		- Point : Quest can be revealed if the player has gained some specific point.
+
+		- Point :   Quest can be revealed if another quest has been completed and the player has gained some specific point
 - Example :
+	-  Quest ID : mastering_quest
+	-  Quest name : Mastering Quest
+	-  Quest description : The quest to master the task
+	-  Achievement ID : master_ach
+	-  Use Quest : true
+	-  Quest ID : expert_quest
+	-  Use Point : true
+	-  Point value : 25
+	-  Action(s) : upload - 30, login - 122 (action id and how many times it should be executed)
+	-  Use notification : Yes
+	-  Notification message : Congratulations! You have completed the Mastering Quest!
