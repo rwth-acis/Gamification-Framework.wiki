@@ -1,7 +1,7 @@
 - Type : Explicit
 - Dependencies :
-	- Action
-	- Achievement
+	- Action : Some actions need to be performed to complete the quest
+	- Achievement : Achievement is given to the player when the player completed the quest
 - Implementation : Define quest id, name, description, quest status, achievement id, constraint to reveal the quest, action(s) that need to be executed, use notification, and notification message
 	- Quest constraint : 
 		- Quest : Quest can be revealed if another quest has been completed. A quest id that need to be completed should be specified
