@@ -1,4 +1,4 @@
-- Type : Implicit
+- Type : Explicit
 - Dependencies : -
 - Depender : 
 	- Action : Player get point(s) when do an action 
@@ -7,4 +7,4 @@
 	- Achievement : Player who gains achievement can be rewarded with some points
 - Implementation : Define point unit name
 - Example :
-	-  	Point unit name : dollar, euro, pts
+	-  Point unit name : dollar, euro, pts
