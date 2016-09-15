@@ -1,7 +1,12 @@
 - Type : Explicit
 - Dependencies : 
-	- Point
-	- Progress
-- Depender : 
-- Implementation : 
+	- Point : Level uses point as the parameter to define which level the player have reached
+- Depender : -
+- Implementation : Define level number, level name, point threshold for each level, use notification message or not, and notification message
 - Example :
+	-  Level number : 7
+	-  Level name : Master
+	-  Level point threshold : 28 
+	-  Use notification : Yes
+	-  Notification message : Congratulations! You are now a master!
+
