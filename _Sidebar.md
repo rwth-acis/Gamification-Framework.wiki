@@ -1,6 +1,7 @@
 [[Home|home]]  
 
 ## Getting started
+* [[Gamifying Application|Gamifying Application]]
 
 
 ## Game Elements Specification
