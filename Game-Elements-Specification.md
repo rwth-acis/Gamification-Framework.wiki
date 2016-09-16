@@ -1,4 +1,4 @@
-## Game Elements Specification
+
 Here are the game elements that are used in Gamification-Framework. From the implementation point of view, they are divided into two categories, implicit implementation and explicit implementation. 
 ### Explicit
 * Quest
