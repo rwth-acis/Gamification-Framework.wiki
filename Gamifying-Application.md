@@ -22,7 +22,9 @@
 
 ### Game elements
 
-Game elements can be seen as a stack of blocks that creates an application. The upper blocks depend on the blocks below. 
+<img src="https://github.com/mabdh/Gamification-Framework/blob/master/docs/image/Picture1.png" width="300">
+
+Game elements can be imagined as a stack of blocks that creates an application. The upper blocks depend on the blocks below. 
 Example :
 Achievement contains the badge and point. Quest has the action and achievement.
 
