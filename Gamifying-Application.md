@@ -16,7 +16,7 @@
 
 # The Use of Gamification Framework
 
-![gamifying](https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/gamifying.png)
+<img src="https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/gamifying.png" width="550">
 
 ## 1. Configure the game elements. **_Go to Gamification Manager Space in the ROLE_**.
 
@@ -24,7 +24,8 @@
 
 <img src="https://github.com/mabdh/Gamification-Framework/blob/master/docs/image/Picture1.png" width="300">
 
-Game elements can be imagined as a stack of blocks that creates an application. The upper blocks depend on the blocks below. 
+Game elements can be imagined as a stack of blocks that creates an application. The upper blocks depend on the blocks below.
+
 Example :
 Achievement contains the badge and point. Quest has the action and achievement.
 
@@ -46,7 +47,7 @@ Configuring Game Elements
 
 ### Using Gamifier Widget
 
-![gamifier front end](https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/gamifier_frontend.PNG)
+<img src="https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/gamifier_frontend.PNG" width="600">
 
 1. Load model using Frontend Component Persistence Widget.
 2. Input Application ID in App ID input field, then „Load Data“.
