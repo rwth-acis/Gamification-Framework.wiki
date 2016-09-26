@@ -2,7 +2,7 @@
 
 ## Getting started
 * [[Gamifying Application|Gamifying Application]]
-
+* [[Issues and Solutions|Issues and Solutions]]
 
 ## Game Elements Specification
 * [[Game Element Achievement|Game-Element-Achievement]]
