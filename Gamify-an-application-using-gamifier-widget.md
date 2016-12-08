@@ -20,4 +20,5 @@ Match HTML element's event captured from application model and action of gamific
 
 # Appendix
 Gamification visualization widget: https://rwth-acis.github.io/Gamification-Visualization-Frontend/widget.xml
+
 Gamified application repository: https://github.com/CAE-Gamified
