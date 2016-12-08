@@ -6,7 +6,7 @@
 ## Steps in gamifier widget.
 
 ### Design
-1.  [[Configure the game elements|Configure the Game Elements]]
+1.  [[Configure the game elements|Configure the Game Elements]] in gamification manager space
 2. Load data (application model and actions of gamification)
 
 ### Integrate
