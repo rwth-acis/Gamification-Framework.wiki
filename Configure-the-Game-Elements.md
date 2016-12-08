@@ -1,11 +1,13 @@
-<img src="https://github.com/mabdh/Gamification-Framework/blob/master/docs/image/Picture1.png" width="300">
+# Concept
 
 Game elements can be imagined as a stack of blocks that creates an application. The upper blocks depend on the blocks below.
-
+<p align="center">
+<img src="https://github.com/mabdh/Gamification-Framework/blob/master/docs/image/Picture1.png" width="300">
+</p>
 Example :
 Achievement contains the badge and point. Quest has the action and achievement.
 
-### Gameplay
+# Gameplay
 The goal is to complete the QUEST(s).
 The player needs to perform the ACTION(s) to complete a QUEST.
 The player who completes a QUEST gets an ACHIEVEMENT.
@@ -14,7 +16,7 @@ The player can reach some LEVEL(s) depends on how much POINT the player has.
 
 **_Game Rules can be created by configuring the Game Elements_**
 
-### Creating the Game Rules
+## Creating the Game Rules
 Configuring Game Elements
 
 ![gamifying steps](https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/gamifyingsteps.PNG)
