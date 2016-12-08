@@ -4,7 +4,7 @@ Configuring the game elements can be done in gamification manage space
 
 Game elements can be imagined as a stack of blocks that creates an application. The upper blocks depend on the blocks below.
 <p align="center">
-<img src="https://github.com/mabdh/Gamification-Framework/blob/master/docs/image/Picture1.png" width="300">
+<img src="https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/Picture1.png" width="300">
 </p>
 Example :
 Achievement contains the badge and point. Quest has the action and achievement.
@@ -28,7 +28,9 @@ Point can be given when players:
 
 ### Define the game elements
 
-![gamifying steps](https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/gamifyingsteps.PNG)
+<p align="center">
+<img src="https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/gamifyingsteps.PNG" width="600">
+</p>
 
 ### Configure the constraints
 
