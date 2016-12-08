@@ -18,7 +18,3 @@ Match HTML element's event captured from application model and action of gamific
 3. Deploy!
 4. Go to the new space or create a new space and add *gamification visualization widget* and the *gamified application widget*
 
-# Appendix
-Gamification visualization widget: https://rwth-acis.github.io/Gamification-Visualization-Frontend/widget.xml
-
-Gamified application repository: https://github.com/CAE-Gamified
