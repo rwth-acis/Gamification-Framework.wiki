@@ -58,6 +58,10 @@ Point can be given when players:
 
 ### Create the game elements and their constraints in gamification manager space
 
+<p align="center">
+<img src="https://github.com/rwth-acis/Gamification-Framework/blob/master/docs/image/widgetsdeps.png" width="300">
+</p>
+
 * Go to *Gamification Game Widget*
 * *Gamification Game Widget* is the center of other widgets
 * Click *Start* and you will be authenticated if you logged in with OpenID connect account
