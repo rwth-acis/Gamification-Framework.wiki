@@ -13,10 +13,11 @@
 Match HTML element's event captured from application model and action of gamification
 
 ### Play
-1. Check *Generate space* if you want to create a new space contain *gamification visualization widget* and *gamified application widget*
+1. Check *Generate space* checkbox if you want to create a new space contains *gamification visualization widget* and the *gamified application widget*
 2. Define new gamified version repository and space name
 3. Deploy!
 4. Go to the new space or create a new space and add *gamification visualization widget* and the *gamified application widget*
 
 # Appendix
 Gamification visualization widget: https://rwth-acis.github.io/Gamification-Visualization-Frontend/widget.xml
+Gamified application repository: https://github.com/CAE-Gamified
