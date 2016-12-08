@@ -2,6 +2,7 @@
 
 ## Getting started
 * [[Gamifying Application|Gamifying an Application]]
+* [[Configure the Game Elements|Configure the Game Elements]]
 * [[Issues and Solutions|Issues and Solutions]]
 
 ## Game Elements Specification
